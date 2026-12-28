@@ -40,12 +40,12 @@
     "exam": 0.9236111111111112,
     "at_level": 15
   },
-  "generations": 30162,
+  "generations": 30354,
   "accepted": 14,
-  "rejected": 30148,
-  "stall": 10068,
+  "rejected": 30340,
+  "stall": 10260,
   "born": "2026-10-24T16:44:49Z",
-  "updated": "2026-12-27T23:15:09Z",
+  "updated": "2026-12-28T06:42:43Z",
   "history": [
     {
       "level": 1,
@@ -215,7 +215,7 @@
   ],
   "memory": {
     "positions": 1187,
-    "games": 5040,
-    "learned": 52521
+    "games": 5072,
+    "learned": 52713
   }
 }
